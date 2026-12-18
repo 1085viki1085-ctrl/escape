@@ -1,7 +1,7 @@
 {
 const $ = id => document.getElementById(id);
 const EMO = ['평소', '기쁨', '슬픔', '분노', '부끄러움'];
-const src = (k, i) => `assets/emo/${k}_${i}.webp`;
+const src = (k, i) => `${k}_${i}.webp`;
 
 const NATIONS = [
  ['arbela','EMPIRE OF ARBELA','아르벨라 제국','붉은 깃발의 해양 제국','붉은 깃발이 휘날리는 석조 황궁과 대성당, 해안을 두른 방벽과 군항. 다섯 나라 중 가장 강한 해군으로 해외 항로를 거머쥐었다.','레온 · 라파엘 · 녹턴 · 가브리엘'],
@@ -46,11 +46,11 @@ const GROUPS = [
 ];
 
 $('nationList').innerHTML = NATIONS.map(([k,en,ko,t,p,w]) => `
- <div class="nation"><div class="frame"><img src="assets/img/${k}.webp" alt="${ko}" loading="lazy"></div>
+ <div class="nation"><div class="frame"><img src="${k}.webp" alt="${ko}" loading="lazy"></div>
  <div class="nm"><div class="en">${en}</div><h3>${ko}</h3><span class="tagr">${t}</span><p>${p}</p><div class="who">출신 · <b>${w}</b></div></div></div>`).join('');
 
 $('isleList').innerHTML = ISLES.map(([k,en,ko,p]) => `
- <div class="isle"><div class="frame"><img src="assets/img/${k}.webp" alt="${ko}" loading="lazy"></div>
+ <div class="isle"><div class="frame"><img src="${k}.webp" alt="${ko}" loading="lazy"></div>
  <div class="cap"><div class="k">${en}</div><h3>${ko}</h3><p>${p}</p></div></div>`).join('');
 
 const ALL = {};
@@ -74,7 +74,7 @@ const poster = (c, navy, lead) => {
 
 $('crewList').innerHTML = GROUPS.map(G => `
  <div class="grp" data-g="${G.g}">
-  <div class="banner"><img src="assets/img/${G.img}.webp" alt="" loading="lazy"><div class="bt"><div class="ben">${G.en}</div><h3>${G.ko}</h3><div class="btag">${G.tag}</div></div></div>
+  <div class="banner"><img src="${G.img}.webp" alt="" loading="lazy"><div class="bt"><div class="ben">${G.en}</div><h3>${G.ko}</h3><div class="btag">${G.tag}</div></div></div>
   ${G.rows.map((r,i) => `<div class="prow${i===0?' first':''}">${r.map(c => poster(c, G.navy, i===0)).join('')}</div>`).join('')}
  </div>`).join('');
 
