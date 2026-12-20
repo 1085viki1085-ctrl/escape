@@ -1,4 +1,4 @@
-# The Great Escape · 스텔라호
+# The Great Escape · 아스트라호
 
 대항해시대 해양 판타지 세계관·인물 소개 사이트.
 
